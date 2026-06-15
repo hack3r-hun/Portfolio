@@ -1,0 +1,10 @@
+/* Additional component-level styling */
+
+main {
+  overflow-x: hidden;
+}
+
+/* Smooth scrolling for anchor links */
+html {
+  scroll-behavior: smooth;
+}

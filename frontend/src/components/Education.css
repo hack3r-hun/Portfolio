@@ -1,0 +1,64 @@
+.education-section {
+  background: transparent;
+}
+
+.education-kicker {
+  display: block;
+  text-align: center;
+}
+
+.education-list {
+  display: grid;
+  gap: 1rem;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  margin-top: 2.2rem;
+}
+
+.education-item {
+  padding: 1.35rem;
+}
+
+.education-date {
+  color: var(--primary-color);
+  display: inline-block;
+  font-size: 0.8rem;
+  font-weight: 900;
+  margin-bottom: 0.8rem;
+}
+
+.education-degree {
+  color: var(--text-color);
+  font-size: 1.28rem;
+  font-weight: 900;
+  line-height: 1.2;
+  margin-bottom: 0.45rem;
+}
+
+.education-institution {
+  color: var(--text-color);
+  font-weight: 800;
+}
+
+.education-location {
+  color: var(--muted-color);
+}
+
+@media (max-width: 680px) {
+  .education-list {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 420px) {
+  .education-list {
+    margin-top: 1.7rem;
+  }
+
+  .education-item {
+    padding: 1rem;
+  }
+
+  .education-degree {
+    font-size: 1.12rem;
+  }
+}

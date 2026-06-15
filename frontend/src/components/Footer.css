@@ -1,0 +1,44 @@
+.footer {
+  background: var(--surface-color);
+  border-top: 1px solid var(--card-border-color);
+  padding: 1.5rem 0;
+}
+
+.footer-container {
+  align-items: center;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+  justify-content: space-between;
+}
+
+.footer-copy,
+.footer-contact {
+  color: var(--muted-color);
+  font-size: 0.92rem;
+  margin: 0;
+}
+
+.footer-contact {
+  align-items: center;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+}
+
+.footer-contact a {
+  color: var(--text-color);
+  font-weight: 800;
+}
+
+@media (max-width: 620px) {
+  .footer-container {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .footer-contact {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+}

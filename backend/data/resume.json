@@ -1,0 +1,123 @@
+{
+  "name": "Rehan Akram",
+  "title": "Technical Project Manager",
+  "summary": "Technical project manager with hands-on experience coordinating software projects from planning to delivery. Strong background in Agile project management, team coordination, client communication, and translating requirements into executable delivery plans. Technically grounded in modern web technologies, enabling clear collaboration with development teams and confident delivery decisions.",
+  "contact": {
+    "phone": "+92 315 2143941",
+    "email": "rehanakram365@gmail.com",
+    "location": "Karachi, Pakistan",
+    "linkedin": "https://linkedin.com/in/rehan-akram"
+  },
+  "skills": [
+    {
+      "category": "Front-End",
+      "items": ["HTML", "CSS", "JavaScript", "React.js", "Next.js", "TypeScript"]
+    },
+    {
+      "category": "Back-End",
+      "items": ["Node.js", "ASP.NET", "C#"]
+    },
+    {
+      "category": "Databases",
+      "items": ["MongoDB", "MySQL", "SQL"]
+    },
+    {
+      "category": "CMS",
+      "items": ["WordPress"]
+    },
+    {
+      "category": "Methodologies",
+      "items": ["Agile", "Scrum", "Sprint Planning", "Delivery Tracking"]
+    },
+    {
+      "category": "Security Tools",
+      "items": ["Burp Suite", "Nmap", "SQLMap"]
+    },
+    {
+      "category": "Project Management Tools",
+      "items": ["Jira", "Trello", "Asana"]
+    },
+    {
+      "category": "UI/UX & Design",
+      "items": ["Figma to implementation", "Wireframes", "Usability Review"]
+    }
+  ],
+  "certifications": [
+    { "title": "Python Programming", "year": "2023" },
+    { "title": "Apprise Certified Cybersecurity Fundamentals (ACCF)", "year": "2024" },
+    { "title": "Practical Ethical Hacking (PEH)", "year": "2024" },
+    { "title": "Practical Web Application Security and Testing", "year": "2024" }
+  ],
+  "experience": [
+    {
+      "role": "Project Coordinator",
+      "company": "Enorness Pvt. Ltd.",
+      "startDate": "Sep 2024",
+      "endDate": "Present",
+      "responsibilities": [
+        "Manage software projects from initiation to completion, ensuring delivery within scope, time and budget.",
+        "Work closely with technical teams and clients to gather requirements and deliver effective solutions.",
+        "Conduct regular status meetings to track progress, address blockers and maintain team alignment.",
+        "Improve project workflows and processes to increase efficiency and reduce delivery delays."
+      ]
+    },
+    {
+      "role": "Junior Project Manager",
+      "company": "Securetackles",
+      "startDate": "May 2025",
+      "endDate": "Jul 2025",
+      "responsibilities": [
+        "Coordinate end-to-end execution of web and mobile software projects using Agile practices.",
+        "Plan sprints, track tasks and manage timelines to ensure on-time delivery.",
+        "Communicate with clients, developers and stakeholders to align requirements and resolve issues.",
+        "Support technical coordination across modern stacks and manage workflows using Jira, Trello and Asana."
+      ]
+    }
+  ],
+  "education": [
+    {
+      "degree": "Bachelors in Software Engineering",
+      "institution": "Bahria University",
+      "location": "Karachi, Pakistan",
+      "startDate": "2022",
+      "endDate": "2026"
+    },
+    {
+      "degree": "Intermediate",
+      "institution": "BCKZ",
+      "location": "Karachi, Pakistan",
+      "startDate": "2020",
+      "endDate": "2022"
+    }
+  ],
+  "projects": [
+    {
+      "name": "ATM Management System",
+      "technologies": ["C#", "Windows Forms"],
+      "image": "project-atm.png",
+      "role": "Team Lead",
+      "description": "Led a team to develop a secure ATM system for customer transactions and administrative operations, with focus on reliability, workflow clarity and performance."
+    },
+    {
+      "name": "Quiz Management System",
+      "technologies": ["Java", "MySQL"],
+      "image": "project-quiz.png",
+      "role": "Coordinator",
+      "description": "Coordinated development of a quiz platform with dynamic question handling, scalable database integration and reliable result storage."
+    },
+    {
+      "name": "Restaurant Management System",
+      "technologies": ["HTML", "CSS", "JavaScript", "Bootstrap"],
+      "image": "project-restaurant.png",
+      "role": "Project Supervisor",
+      "description": "Supervised development of a web-based restaurant system for orders, inventory and customer data, with focus on usability and smooth operations."
+    },
+    {
+      "name": "Event Management System",
+      "technologies": ["ASP.NET MVC", "SQL"],
+      "image": "project-event.png",
+      "role": "Project Manager",
+      "description": "Managed development of an end-to-end event management platform covering backend operations, database workflows and process optimization."
+    }
+  ]
+}
